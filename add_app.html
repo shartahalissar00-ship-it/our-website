@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إضافة تطبيق جديد</title>
+
+  <style>
+    body {
+      font-family: "Tajawal", sans-serif;
+      direction: rtl;
+      background-color: #f7f9fc;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #e0009d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .form-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin: 50px auto;
+      width: 80%;
+      max-width: 600px;
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-container h2 {
+      color: #e0009d;
+      margin-bottom: 20px;
+    }
+
+    form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: bold;
+      color: #333;
+      text-align: right;
+    }
+
+    input[type="text"],
+    input[type="url"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    button {
+      background-color: #e0009d;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #e0009d;
+    }
+
+    footer {
+      background-color: #e0009d;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+
+    .error {
+      color: red;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>إضافة تطبيق جديد</h1>
+    <nav>
+      <a href="home.html">الصفحة الرئيسية</a>
+      <a href="AboutUs.html">من نحن</a>
+      <a href="apps.html">التطبيقات</a>
+      <a href="add_app.html">إضافة تطبيق</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <h2>🧠 أضف تطبيق ذكاء اصطناعي جديد</h2>
+
+      <form id="appForm">
+        <label>اسم التطبيق (أحرف إنجليزية فقط بدون فراغات):</label>
+        <input type="text" id="appName" placeholder="مثال: ChatGPT" required>
+
+        <label>اسم الشركة المطوّرة (أحرف إنجليزية فقط بدون فراغات):</label>
+        <input type="text" id="company" placeholder="مثال: OpenAI" required>
+
+        <label>رابط الموقع أو التطبيق (URL):</label>
+        <input type="url" id="appURL" placeholder="https://example.com" required>
+
+        <label>مجاني أم لا:</label>
+        <select id="isFree" required>
+          <option value="">اختر</option>
+          <option value="نعم">نعم</option>
+          <option value="لا">لا</option>
+        </select>
+
+        <label>مجال الاستخدام:</label>
+        <select id="category" required>
+          <option value="">اختر المجال</option>
+          <option value="Education">Education</option>
+          <option value="E-Commerce">E-Commerce</option>
+          <option value="Robotics">Robotics</option>
+          <option value="Health">Health</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label>شرح مختصر عن التطبيق:</label>
+        <textarea id="description" placeholder="أدخل وصفاً مختصراً" required></textarea>
+
+        <div class="buttons">
+          <button type="button" onclick="submitForm()">إرسال</button>
+          <button type="reset">إعادة</button>
+        </div>
+
+        <p class="error" id="errorMsg"></p>
+      </form>
+    </div>
+  </main>
+<footer>
+    <p>© 2025 جميع الحقوق محفوظة - موقع تطبيقات الذكاء الاصطناعي</p>
+  </footer>
+
+  <script>
+    function submitForm() {
+      const name = document.getElementById("appName").value.trim();
+      const company = document.getElementById("company").value.trim();
+      const url = document.getElementById("appURL").value.trim();
+      const isFree = document.getElementById("isFree").value;
+      const category = document.getElementById("category").value;
+      const desc = document.getElementById("description").value.trim();
+      const errorMsg = document.getElementById("errorMsg");
+
+      const englishRegex = /^[A-Za-z]+$/;
+      const urlRegex = /^https?:\/\/[^\s$.?#].[^\s]*$/;
+
+      // التحقق من المدخلات
+      if (!englishRegex.test(name)) {
+        errorMsg.textContent = "❌ اسم التطبيق يجب أن يحتوي على أحرف إنجليزية فقط بدون فراغات.";
+        return;
+      }
+      if (!englishRegex.test(company)) {
+        errorMsg.textContent = "❌ اسم الشركة يجب أن يحتوي على أحرف إنجليزية فقط بدون فراغات.";
+        return;
+      }
+      if (!urlRegex.test(url)) {
+        errorMsg.textContent = "❌ يرجى إدخال رابط صحيح يبدأ بـ https://";
+        return;
+      }
+      if (!isFree||!category || !desc) {
+        errorMsg.textContent = "❌ يرجى تعبئة جميع الحقول المطلوبة.";
+        return;
+      }
+
+      // نجاح التحقق
+      errorMsg.textContent = "";
+      alert("✅ تم إرسال البيانات بنجاح!");
+      
+      // الانتقال إلى صفحة التطبيقات
+      window.location.href = "apps.html";
+    }
+  </script>
+</body>
+</html>

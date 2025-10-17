@@ -1,0 +1,90 @@
+body {
+  font-family: "Tajawal", sans-serif;
+  direction: rtl;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #e0009d;
+  background-image: linear-gradient(to right, #e0009d, #e0009d);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 30px;
+  text-align: center;
+}
+
+h2 {
+  color: #e0009d;
+  margin-bottom: 20px;
+}
+
+.ai-table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 85%;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.ai-table th {
+  background-color: #e0009d;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.ai-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.ai-table tr:hover {
+  background-color: #f3e9ff;
+}
+
+.details-btn {
+  background-color: #e0009d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.details-btn:hover {
+  background-color: #e0009d;
+}
+
+footer {
+  background-color: #e0009d;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التطبيقات - موقع الذكاء الاصطناعي</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background-color: #f7f9fc;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+
+    header {
+      background-color: #e0009d;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    table {
+      width: 90%;
+      margin: 40px auto;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #e0009d;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    .details {
+      display: none;
+      background-color: #f9f9f9;
+      text-align: right;
+      padding: 15px 25px;
+      color: #333;
+      border-top: 1px solid #ccc;
+      line-height: 1.8;
+    }
+
+    .details img {
+      width: 100px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    audio, video {
+      margin-top: 10px;
+      width: 250px;
+      border-radius: 10px;
+      display: block;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #e0009d;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>تطبيقات الذكاء الاصطناعي</h1>
+    <nav>
+      <a href="home.html">الصفحة الرئيسية</a>
+      <a href="AboutUs.html">من نحن</a>
+      <a href="apps.html">التطبيقات</a>
+      <a href="add_app.html">إضافة تطبيق</a>
+    </nav>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>اسم التطبيق</th>
+          <th>اسم الشركة المطوّرة</th>
+          <th>مجال الاستخدام</th>
+          <th>مجاني</th>
+          <th>إظهار التفاصيل</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <!-- التطبيق 1 -->
+        <tr>
+          <td>ChatGPT</td>
+          <td>OpenAI</td>
+          <td>المحادثة الذكية وكتابة النصوص</td>
+          <td><input type="checkbox" checked disabled></td>
+          <td><input type="checkbox" class="show-details" data-target="details1"></td>
+        </tr>
+        <tr id="details1" class="details">
+          <td colspan="5">
+            <p><strong>عنوان الموقع:</strong>
+              <a href="https://chat.openai.com" target="_blank">https://chat.openai.com</a></p>
+            <p><strong>شرح مختصر:</strong> تطبيق يعتمد على الذكاء الاصطناعي لتوليد النصوص والإجابة على الأسئلة.</p>
+            <p><strong>صورة (Logo):</strong></p>
+            <img src="images/chatgbt_logo.jpg" alt="ChatGPT logo">
+            <p><strong>فيديو توضيحي:</strong></p>
+            <div style="text-align: center; margin-top:15px;">
+            
+            <video controls width="320">
+              <source src="videos/chatgbt_vid.mp4" type="video/mp4"> 
+          
+            </video>
+            </div>
+          </td>
+        </tr>
+
+        <!-- التطبيق 2 -->
+        <tr>
+          <td>Google Lens</td>
+          <td>Google</td>
+          <td>تحليل الصور والتعرّف على الأشياء</td>
+          <td><input type="checkbox" checked disabled></td>
+          <td><input type="checkbox" class="show-details" data-target="details2"></td>
+        </tr>
+        <tr id="details2" class="details">
+          <td colspan="5">
+            <p><strong>عنوان الموقع:</strong>
+              <a href="https://lens.google.com" target="_blank">https://lens.google.com</a></p>
+              <p><strong>شرح مختصر:</strong> تطبيق للتعرف على الأشياء والنصوص من الصور باستخدام الكاميرا.</p>
+            <p><strong>صورة (Logo):</strong></p>
+            <img src="images/lens_logo.jpg" alt="Google lens logo" width="120">
+            <p><strong>فيديو توضيحي:</strong></p>
+            <video controls>
+              <source src="videos/google_lens.mp4" type="video/mp4">
+            </video>
+          </td>
+        </tr>
+
+        <!-- التطبيق 3 -->
+        <tr>
+          <td>Grammarly</td>
+          <td>Grammarly Inc.</td>
+          <td>تصحيح النصوص الإنجليزية</td>
+          <td><input type="checkbox" checked disabled></td>
+          <td><input type="checkbox" class="show-details" data-target="details3"></td>
+        </tr>
+        <tr id="details3" class="details">
+          <td colspan="5">
+            <p><strong>عنوان الموقع:</strong>
+              <a href="https://www.grammarly.com" target="_blank">https://www.grammarly.com</a></p>
+            <p><strong>شرح مختصر:</strong> أداة ذكية لتصحيح الأخطاء اللغوية والنحوية واقتراح تحسينات في الأسلوب.</p>
+            <p><strong>صورة (Logo):</strong></p>
+            <img src="images/Grammarly_logo.jpg" alt="Grammarly logo">
+            <p><strong>فيديو:</strong></p>
+            <video controls>
+              <source src="videos/grammaly_vid.mp4" type="video/mp4">
+            </video>
+          </td>
+        </tr>
+
+        <!-- التطبيق 4 -->
+        <tr>
+          <td>Midjourney</td>
+          <td>Midjourney Labs</td>
+          <td>توليد الصور بالذكاء الاصطناعي</td>
+          <td><input type="checkbox" disabled></td>
+          <td><input type="checkbox" class="show-details" data-target="details4"></td>
+        </tr>
+        <tr id="details4" class="details">
+          <td colspan="5">
+            <p><strong>عنوان الموقع:</strong>
+              <a href="https://www.midjourney.com" target="_blank">https://www.midjourney.com</a></p>
+            <p><strong>شرح مختصر:</strong> يُحوّل الأوصاف النصية إلى صور فنية واقعية باستخدام الذكاء الاصطناعي.</p>
+            <p><strong>صورة (Logo):</strong></p>
+            <img src="images/Midjourney_logo.jpg" alt="Midjourney logo">
+            <p><strong>فيديو:</strong></p>
+            <video controls>
+              <source src="videos/Midjourney_vid.mp4" type="video/mp4">
+            </video>
+          </td>
+        </tr>
+
+        <!-- التطبيق 5 -->
+        <tr>
+          <td>Siri</td>
+          <td>Apple</td>
+          <td>المساعد الصوتي الذكي</td>
+          <td><input type="checkbox" checked disabled></td>
+          <td><input type="checkbox" class="show-details" data-target="details5"></td>
+        </tr>
+        <tr id="details5" class="details">
+          <td colspan="5">
+            <p><strong>عنوان الموقع:</strong>
+              <a href="https://www.apple.com/siri" target="_blank">https://www.apple.com/siri</a></p>
+            <p><strong>شرح مختصر:</strong> مساعد صوتي يساعد المستخدم على تنفيذ الأوامر الصوتية والتفاعل مع الأجهزة.</p>
+            <p><strong>صورة (Logo):</strong></p>
+            <img src="images/siri_logo.jpg"alt=" siri logo">
+            <p><strong>فيديو:</strong></p>
+            <video controls>
+              <source src="videos/siri_vid.mp4" type="video/mp4">
+            </video>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة - موقع تطبيقات الذكاء الاصطناعي</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.show-details').forEach(box => {
+      box.addEventListener('change', function() {
+        const detailsRow = document.getElementById(this.dataset.target);
+        detailsRow.style.display = this.checked ? 'table-row' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
